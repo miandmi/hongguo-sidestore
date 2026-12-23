@@ -1,0 +1,33 @@
+{
+  "name": "红果独立版 · 正式版（非官方源）",
+  "identifier": "io.github.miandmi.hongguo.stable",
+  "apps": [
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "localizedDescription": "红果独立版 · 正式版",
+      "iconURL": "https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.2/distribution/icon.png",
+      "tintColor": "E8463F",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "buildVersion": "43",
+          "date": "2026-12-16T15:31:49Z",
+          "localizedDescription": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
+          "size": 4545893,
+          "minOSVersion": "16.0",
+          "sha256": "f2f6452256669cf830c9efafc8aaa4d1b26b719da561c2f6a98e976a29dad56c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把红果账号登录二维码保存到相册，便于在另一台设备上扫码。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
